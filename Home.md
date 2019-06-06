@@ -5,7 +5,7 @@
 
 ##### 글
 
-- [ ] Understanding Javascript Call Stack, Event Loops — Gaurav Pandvia <br>
+- [x] Understanding Javascript Call Stack, Event Loops — Gaurav Pandvia <br>
 📜 Understanding the JavaScript Call Stack — Charles Freeborn<br>
 📜 Javascript: What Is The Execution Context? What Is The Call Stack? — Valentino Gagliardi<br>
 📜 What is the JS Event Loop and Call Stack? — Jess Telford<br>
